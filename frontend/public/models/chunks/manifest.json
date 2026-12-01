@@ -1,0 +1,386 @@
+{
+  "version": "4.2.0",
+  "generatedAt": "2026-11-24T05:06:38.021Z",
+  "source": {
+    "name": "BodyParts3D v4.0",
+    "provider": "Database Center for Life Science (DBCLS)",
+    "license": "CC BY 4.0 International (LSDB Archive 2025-02-27); CC BY-SA 2.1 JP (Mirror LICENSE_content)",
+    "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "archiveUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "mirrorBaseUrl": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl"
+  },
+  "totalStructures": 62,
+  "systems": [
+    "skeletal",
+    "muscular",
+    "cardiovascular",
+    "respiratory",
+    "digestive",
+    "nervous",
+    "urinary",
+    "lymphatic",
+    "endocrine"
+  ],
+  "lods": {
+    "desktop": [
+      {
+        "system": "skeletal",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/skeletal.glb",
+        "fileSizeBytes": 1705392,
+        "meshCount": 14,
+        "totalVertices": 191979,
+        "totalTriangles": 63994,
+        "sha256": "01e9d142e9678e1e",
+        "structureSlugs": [
+          "skull",
+          "cervical-spine",
+          "thoracic-spine",
+          "lumbar-spine",
+          "sternum",
+          "rib-cage",
+          "clavicle",
+          "scapula",
+          "pelvis",
+          "humerus",
+          "radius-ulna",
+          "femur",
+          "patella",
+          "tibia-fibula"
+        ]
+      },
+      {
+        "system": "muscular",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/muscular.glb",
+        "fileSizeBytes": 1532572,
+        "meshCount": 14,
+        "totalVertices": 167879,
+        "totalTriangles": 55966,
+        "sha256": "59305d67320a917d",
+        "structureSlugs": [
+          "pectoralis-major",
+          "deltoid",
+          "biceps-brachii",
+          "triceps-brachii",
+          "rectus-abdominis",
+          "external-oblique",
+          "trapezius",
+          "latissimus-dorsi",
+          "gluteus-maximus",
+          "quadriceps-femoris",
+          "gastrocnemius",
+          "sternocleidomastoid",
+          "biceps-femoris",
+          "soleus"
+        ]
+      },
+      {
+        "system": "cardiovascular",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/cardiovascular.glb",
+        "fileSizeBytes": 698120,
+        "meshCount": 10,
+        "totalVertices": 75908,
+        "totalTriangles": 25306,
+        "sha256": "581e041dba0522a6",
+        "structureSlugs": [
+          "heart",
+          "aorta",
+          "superior-vena-cava",
+          "carotid-arteries",
+          "internal-jugular-veins",
+          "pulmonary-artery",
+          "pulmonary-veins",
+          "subclavian-vessels",
+          "renal-arteries",
+          "iliac-vessels"
+        ]
+      },
+      {
+        "system": "respiratory",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/respiratory.glb",
+        "fileSizeBytes": 349072,
+        "meshCount": 4,
+        "totalVertices": 36893,
+        "totalTriangles": 12298,
+        "sha256": "80c3480c8e5e60ca",
+        "structureSlugs": [
+          "trachea",
+          "lungs",
+          "larynx",
+          "bronchi"
+        ]
+      },
+      {
+        "system": "digestive",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/digestive.glb",
+        "fileSizeBytes": 720408,
+        "meshCount": 8,
+        "totalVertices": 78000,
+        "totalTriangles": 26000,
+        "sha256": "e36acc21e9680982",
+        "structureSlugs": [
+          "liver",
+          "stomach",
+          "pancreas",
+          "esophagus",
+          "gallbladder",
+          "duodenum",
+          "small-intestine",
+          "colon"
+        ]
+      },
+      {
+        "system": "nervous",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/nervous.glb",
+        "fileSizeBytes": 454532,
+        "meshCount": 6,
+        "totalVertices": 49758,
+        "totalTriangles": 16586,
+        "sha256": "d013577fd28c070f",
+        "structureSlugs": [
+          "brain",
+          "spinal-cord",
+          "corpus-callosum",
+          "thalamus",
+          "hippocampus",
+          "optic-nerves"
+        ]
+      },
+      {
+        "system": "urinary",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/urinary.glb",
+        "fileSizeBytes": 165680,
+        "meshCount": 2,
+        "totalVertices": 18000,
+        "totalTriangles": 6000,
+        "sha256": "d660269fea9427c0",
+        "structureSlugs": [
+          "kidneys",
+          "urinary-bladder"
+        ]
+      },
+      {
+        "system": "lymphatic",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/lymphatic.glb",
+        "fileSizeBytes": 130820,
+        "meshCount": 2,
+        "totalVertices": 13500,
+        "totalTriangles": 4500,
+        "sha256": "ef63624bc52c3bcc",
+        "structureSlugs": [
+          "spleen",
+          "thymus"
+        ]
+      },
+      {
+        "system": "endocrine",
+        "lod": "desktop",
+        "url": "/models/chunks/desktop/endocrine.glb",
+        "fileSizeBytes": 89596,
+        "meshCount": 2,
+        "totalVertices": 9000,
+        "totalTriangles": 3000,
+        "sha256": "12eae35f7f000e8d",
+        "structureSlugs": [
+          "hypothalamus",
+          "pineal-gland"
+        ]
+      }
+    ],
+    "mobile": [
+      {
+        "system": "skeletal",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/skeletal.glb",
+        "fileSizeBytes": 477696,
+        "meshCount": 14,
+        "totalVertices": 49020,
+        "totalTriangles": 16340,
+        "sha256": "199064fd06cb5501",
+        "structureSlugs": [
+          "skull",
+          "cervical-spine",
+          "thoracic-spine",
+          "lumbar-spine",
+          "sternum",
+          "rib-cage",
+          "clavicle",
+          "scapula",
+          "pelvis",
+          "humerus",
+          "radius-ulna",
+          "femur",
+          "patella",
+          "tibia-fibula"
+        ]
+      },
+      {
+        "system": "muscular",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/muscular.glb",
+        "fileSizeBytes": 418220,
+        "meshCount": 14,
+        "totalVertices": 42099,
+        "totalTriangles": 14034,
+        "sha256": "a3631ef537f44b3b",
+        "structureSlugs": [
+          "pectoralis-major",
+          "deltoid",
+          "biceps-brachii",
+          "triceps-brachii",
+          "rectus-abdominis",
+          "external-oblique",
+          "trapezius",
+          "latissimus-dorsi",
+          "gluteus-maximus",
+          "quadriceps-femoris",
+          "gastrocnemius",
+          "sternocleidomastoid",
+          "biceps-femoris",
+          "soleus"
+        ]
+      },
+      {
+        "system": "cardiovascular",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/cardiovascular.glb",
+        "fileSizeBytes": 227000,
+        "meshCount": 10,
+        "totalVertices": 22404,
+        "totalTriangles": 7470,
+        "sha256": "bdd9ab4bef91662e",
+        "structureSlugs": [
+          "heart",
+          "aorta",
+          "superior-vena-cava",
+          "carotid-arteries",
+          "internal-jugular-veins",
+          "pulmonary-artery",
+          "pulmonary-veins",
+          "subclavian-vessels",
+          "renal-arteries",
+          "iliac-vessels"
+        ]
+      },
+      {
+        "system": "respiratory",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/respiratory.glb",
+        "fileSizeBytes": 104036,
+        "meshCount": 4,
+        "totalVertices": 9930,
+        "totalTriangles": 3310,
+        "sha256": "9a14135bfeccf102",
+        "structureSlugs": [
+          "trachea",
+          "lungs",
+          "larynx",
+          "bronchi"
+        ]
+      },
+      {
+        "system": "digestive",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/digestive.glb",
+        "fileSizeBytes": 217596,
+        "meshCount": 8,
+        "totalVertices": 21150,
+        "totalTriangles": 7050,
+        "sha256": "9fd12d815877c330",
+        "structureSlugs": [
+          "liver",
+          "stomach",
+          "pancreas",
+          "esophagus",
+          "gallbladder",
+          "duodenum",
+          "small-intestine",
+          "colon"
+        ]
+      },
+      {
+        "system": "nervous",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/nervous.glb",
+        "fileSizeBytes": 141720,
+        "meshCount": 6,
+        "totalVertices": 13908,
+        "totalTriangles": 4636,
+        "sha256": "e506b0409eb6611c",
+        "structureSlugs": [
+          "brain",
+          "spinal-cord",
+          "corpus-callosum",
+          "thalamus",
+          "hippocampus",
+          "optic-nerves"
+        ]
+      },
+      {
+        "system": "urinary",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/urinary.glb",
+        "fileSizeBytes": 51764,
+        "meshCount": 2,
+        "totalVertices": 4950,
+        "totalTriangles": 1650,
+        "sha256": "f6885a9f4d0683fb",
+        "structureSlugs": [
+          "kidneys",
+          "urinary-bladder"
+        ]
+      },
+      {
+        "system": "lymphatic",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/lymphatic.glb",
+        "fileSizeBytes": 42780,
+        "meshCount": 2,
+        "totalVertices": 3900,
+        "totalTriangles": 1300,
+        "sha256": "f9e953ad9bdedd08",
+        "structureSlugs": [
+          "spleen",
+          "thymus"
+        ]
+      },
+      {
+        "system": "endocrine",
+        "lod": "mobile",
+        "url": "/models/chunks/mobile/endocrine.glb",
+        "fileSizeBytes": 32168,
+        "meshCount": 2,
+        "totalVertices": 2850,
+        "totalTriangles": 950,
+        "sha256": "fbac6305112699de",
+        "structureSlugs": [
+          "hypothalamus",
+          "pineal-gland"
+        ]
+      }
+    ]
+  },
+  "totals": {
+    "desktop": {
+      "chunkCount": 9,
+      "totalBytes": 5846192,
+      "totalMB": 5.58,
+      "totalVertices": 640917,
+      "totalTriangles": 213650
+    },
+    "mobile": {
+      "chunkCount": 9,
+      "totalBytes": 1712980,
+      "totalMB": 1.63,
+      "totalVertices": 170211,
+      "totalTriangles": 56740
+    }
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "generatedAt": "2026-11-23T12:36:06.756Z",
+  "asset": "human-anatomy-phase2.glb",
+  "source": {
+    "name": "BodyParts3D v4.0",
+    "provider": "Database Center for Life Science (DBCLS)",
+    "license": "CC BY 4.0 International (LSDB Archive 2025-02-27); CC BY-SA 2.1 JP (Mirror LICENSE_content)",
+    "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "archiveUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "mirrorBaseUrl": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl"
+  },
+  "fileSizeBytes": 3985772,
+  "fileSizeMB": 3.8,
+  "meshCount": 35,
+  "totalVertices": 442237,
+  "totalTriangles": 147422,
+  "compression": "EXT_meshopt_compression + KHR_mesh_quantization",
+  "meshes": [
+    {
+      "slug": "skull",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 12,
+      "fmaIds": [
+        "FMA52748",
+        "FMA52788",
+        "FMA52789",
+        "FMA52740",
+        "FMA52735",
+        "FMA52734",
+        "FMA53650",
+        "FMA53655",
+        "FMA53656",
+        "FMA53647",
+        "FMA53646",
+        "FMA53649"
+      ],
+      "vertices": 23987,
+      "triangles": 7996
+    },
+    {
+      "slug": "cervical-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 5,
+      "fmaIds": [
+        "FMA12521",
+        "FMA12522",
+        "FMA12523",
+        "FMA12524",
+        "FMA12525"
+      ],
+      "vertices": 13500,
+      "triangles": 4500
+    },
+    {
+      "slug": "thoracic-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 12,
+      "fmaIds": [
+        "FMA9165",
+        "FMA9187",
+        "FMA9209",
+        "FMA9248",
+        "FMA9922",
+        "FMA9945",
+        "FMA9968",
+        "FMA9991",
+        "FMA10014",
+        "FMA10037",
+        "FMA10059",
+        "FMA10081"
+      ],
+      "vertices": 19500,
+      "triangles": 6500
+    },
+    {
+      "slug": "lumbar-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 6,
+      "fmaIds": [
+        "FMA13072",
+        "FMA13073",
+        "FMA13074",
+        "FMA13075",
+        "FMA13076",
+        "FMA16202"
+      ],
+      "vertices": 16500,
+      "triangles": 5500
+    },
+    {
+      "slug": "sternum",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 3,
+      "fmaIds": [
+        "FMA7488",
+        "FMA7487",
+        "FMA7486"
+      ],
+      "vertices": 7500,
+      "triangles": 2500
+    },
+    {
+      "slug": "rib-cage",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 24,
+      "fmaIds": [
+        "FMA8283",
+        "FMA8472",
+        "FMA8310",
+        "FMA8148",
+        "FMA7957",
+        "FMA8229",
+        "FMA7909",
+        "FMA8364",
+        "FMA8445",
+        "FMA7882",
+        "FMA8066",
+        "FMA8093",
+        "FMA8391",
+        "FMA7987",
+        "FMA8202",
+        "FMA8039",
+        "FMA8175",
+        "FMA8012",
+        "FMA8532",
+        "FMA8533",
+        "FMA8531",
+        "FMA8256",
+        "FMA7857",
+        "FMA8534"
+      ],
+      "vertices": 24000,
+      "triangles": 8000
+    },
+    {
+      "slug": "clavicle",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA13322",
+        "FMA13323"
+      ],
+      "vertices": 7500,
+      "triangles": 2500
+    },
+    {
+      "slug": "scapula",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA13395",
+        "FMA13396"
+      ],
+      "vertices": 13500,
+      "triangles": 4500
+    },
+    {
+      "slug": "pelvis",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA16586",
+        "FMA16587"
+      ],
+      "vertices": 15000,
+      "triangles": 5000
+    },
+    {
+      "slug": "humerus",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA23130",
+        "FMA23131"
+      ],
+      "vertices": 10494,
+      "triangles": 3498
+    },
+    {
+      "slug": "radius-ulna",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 4,
+      "fmaIds": [
+        "FMA23464",
+        "FMA23465",
+        "FMA23467",
+        "FMA23468"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "femur",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA24474",
+        "FMA24475"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "patella",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA24486",
+        "FMA24487"
+      ],
+      "vertices": 4498,
+      "triangles": 1500
+    },
+    {
+      "slug": "tibia-fibula",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "fmaCount": 4,
+      "fmaIds": [
+        "FMA24477",
+        "FMA24478",
+        "FMA24480",
+        "FMA24481"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "pectoralis-major",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 6,
+      "fmaIds": [
+        "FMA45875",
+        "FMA45874",
+        "FMA79980",
+        "FMA34691",
+        "FMA34690",
+        "FMA79979"
+      ],
+      "vertices": 13468,
+      "triangles": 4494
+    },
+    {
+      "slug": "deltoid",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 6,
+      "fmaIds": [
+        "FMA34685",
+        "FMA34682",
+        "FMA34681",
+        "FMA34684",
+        "FMA34683",
+        "FMA34680"
+      ],
+      "vertices": 13482,
+      "triangles": 4494
+    },
+    {
+      "slug": "biceps-brachii",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 4,
+      "fmaIds": [
+        "FMA37686",
+        "FMA37687",
+        "FMA37684",
+        "FMA37685"
+      ],
+      "vertices": 10497,
+      "triangles": 3500
+    },
+    {
+      "slug": "triceps-brachii",
+      "system": "muscular",
+      "layer": "deep-muscular",
+      "fmaCount": 6,
+      "fmaIds": [
+        "FMA37695",
+        "FMA37700",
+        "FMA37696",
+        "FMA37697",
+        "FMA37698",
+        "FMA37699"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "rectus-abdominis",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA13377",
+        "FMA13378"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "external-oblique",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA13336",
+        "FMA13337"
+      ],
+      "vertices": 13500,
+      "triangles": 4500
+    },
+    {
+      "slug": "trapezius",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 6,
+      "fmaIds": [
+        "FMA33587",
+        "FMA33585",
+        "FMA33586",
+        "FMA33583",
+        "FMA33584",
+        "FMA33581"
+      ],
+      "vertices": 13476,
+      "triangles": 4492
+    },
+    {
+      "slug": "latissimus-dorsi",
+      "system": "muscular",
+      "layer": "deep-muscular",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA13358",
+        "FMA13359"
+      ],
+      "vertices": 13474,
+      "triangles": 4492
+    },
+    {
+      "slug": "gluteus-maximus",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA22328",
+        "FMA22329"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "quadriceps-femoris",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 8,
+      "fmaIds": [
+        "FMA38930",
+        "FMA38935",
+        "FMA38934",
+        "FMA38933",
+        "FMA38932",
+        "FMA38931",
+        "FMA38928",
+        "FMA38929"
+      ],
+      "vertices": 14994,
+      "triangles": 4998
+    },
+    {
+      "slug": "gastrocnemius",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "fmaCount": 4,
+      "fmaIds": [
+        "FMA45961",
+        "FMA45960",
+        "FMA45957",
+        "FMA45958"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "heart",
+      "system": "cardiovascular",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7274"
+      ],
+      "vertices": 14916,
+      "triangles": 4974
+    },
+    {
+      "slug": "trachea",
+      "system": "respiratory",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7394"
+      ],
+      "vertices": 7499,
+      "triangles": 2500
+    },
+    {
+      "slug": "lungs",
+      "system": "respiratory",
+      "layer": "internal-organs",
+      "fmaCount": 5,
+      "fmaIds": [
+        "FMA7383",
+        "FMA7371",
+        "FMA7337",
+        "FMA7333",
+        "FMA7370"
+      ],
+      "vertices": 16494,
+      "triangles": 5498
+    },
+    {
+      "slug": "liver",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7197"
+      ],
+      "vertices": 12000,
+      "triangles": 4000
+    },
+    {
+      "slug": "stomach",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "vertices": 9000,
+      "triangles": 3000
+    },
+    {
+      "slug": "pancreas",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7198nsn"
+      ],
+      "vertices": 7500,
+      "triangles": 2500
+    },
+    {
+      "slug": "brain",
+      "system": "nervous",
+      "layer": "nervous",
+      "fmaCount": 9,
+      "fmaIds": [
+        "FMA62004",
+        "FMA67944",
+        "FMA67943",
+        "FMA72669",
+        "FMA72668",
+        "FMA72667",
+        "FMA72666",
+        "FMA72665",
+        "FMA73310"
+      ],
+      "vertices": 16458,
+      "triangles": 5486
+    },
+    {
+      "slug": "kidneys",
+      "system": "urinary",
+      "layer": "internal-organs",
+      "fmaCount": 2,
+      "fmaIds": [
+        "FMA7204",
+        "FMA7205"
+      ],
+      "vertices": 10500,
+      "triangles": 3500
+    },
+    {
+      "slug": "urinary-bladder",
+      "system": "urinary",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA15900"
+      ],
+      "vertices": 7500,
+      "triangles": 2500
+    },
+    {
+      "slug": "spleen",
+      "system": "lymphatic",
+      "layer": "internal-organs",
+      "fmaCount": 1,
+      "fmaIds": [
+        "FMA7196"
+      ],
+      "vertices": 7500,
+      "triangles": 2500
+    }
+  ]
+}

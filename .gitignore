@@ -1,0 +1,42 @@
+# Dependencies & builds
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+backend/bin/
+*.exe
+*.out
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Local databases & runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Coverage & test output
+coverage/
+frontend/coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large third-party raw 3D source archives (downloaded reproducibly by pipeline)
+assets/3d-models/sources/
+
+# Documentation & phase planning/QA files
+docs/
+*.md
+.github/workflows/
+scripts/capture-phase*.mjs
+scripts/run-phase*.mjs
+scripts/verify-phase*.mjs

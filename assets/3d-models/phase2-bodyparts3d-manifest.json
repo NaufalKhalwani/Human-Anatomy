@@ -1,0 +1,328 @@
+{
+  "version": "2.0.0",
+  "source": {
+    "name": "BodyParts3D v4.0",
+    "provider": "Database Center for Life Science (DBCLS)",
+    "license": "CC BY 4.0 International (LSDB Archive 2025-02-27); CC BY-SA 2.1 JP (Mirror LICENSE_content)",
+    "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "archiveUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "mirrorBaseUrl": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl"
+  },
+  "structures": [
+    {
+      "slug": "skull",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.62,
+      "fmaIds": ["FMA52748", "FMA52788", "FMA52789", "FMA52740", "FMA52735", "FMA52734", "FMA53650", "FMA53655", "FMA53656", "FMA53647", "FMA53646", "FMA53649"],
+      "targetTriangles": 8000
+    },
+    {
+      "slug": "cervical-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.88, 0.86, 0.80],
+      "roughness": 0.65,
+      "fmaIds": ["FMA12521", "FMA12522", "FMA12523", "FMA12524", "FMA12525"],
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "thoracic-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.88, 0.86, 0.80],
+      "roughness": 0.65,
+      "fmaIds": ["FMA9165", "FMA9187", "FMA9209", "FMA9248", "FMA9922", "FMA9945", "FMA9968", "FMA9991", "FMA10014", "FMA10037", "FMA10059", "FMA10081"],
+      "targetTriangles": 6500
+    },
+    {
+      "slug": "lumbar-spine",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.88, 0.86, 0.80],
+      "roughness": 0.65,
+      "fmaIds": ["FMA13072", "FMA13073", "FMA13074", "FMA13075", "FMA13076", "FMA16202"],
+      "targetTriangles": 5500
+    },
+    {
+      "slug": "sternum",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.62,
+      "fmaIds": ["FMA7488", "FMA7487", "FMA7486"],
+      "targetTriangles": 2500
+    },
+    {
+      "slug": "rib-cage",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.62,
+      "compositeFma": "FMA71331",
+      "targetTriangles": 8000
+    },
+    {
+      "slug": "clavicle",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA13322", "FMA13323"],
+      "targetTriangles": 2500
+    },
+    {
+      "slug": "scapula",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.62,
+      "fmaIds": ["FMA13395", "FMA13396"],
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "pelvis",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.62,
+      "fmaIds": ["FMA16586", "FMA16587"],
+      "targetTriangles": 5000
+    },
+    {
+      "slug": "humerus",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA23130", "FMA23131"],
+      "targetTriangles": 3500
+    },
+    {
+      "slug": "radius-ulna",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA23464", "FMA23465", "FMA23467", "FMA23468"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "femur",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA24474", "FMA24475"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "patella",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA24486", "FMA24487"],
+      "targetTriangles": 1500
+    },
+    {
+      "slug": "tibia-fibula",
+      "system": "skeletal",
+      "layer": "skeletal",
+      "color": [0.89, 0.87, 0.82],
+      "roughness": 0.60,
+      "fmaIds": ["FMA24477", "FMA24478", "FMA24480", "FMA24481"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "pectoralis-major",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.72, 0.28, 0.30],
+      "roughness": 0.55,
+      "compositeFma": "FMA9627",
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "deltoid",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.74, 0.30, 0.32],
+      "roughness": 0.55,
+      "compositeFma": "FMA32521",
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "biceps-brachii",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.72, 0.27, 0.29],
+      "roughness": 0.55,
+      "compositeFma": "FMA37670",
+      "targetTriangles": 3500
+    },
+    {
+      "slug": "triceps-brachii",
+      "system": "muscular",
+      "layer": "deep-muscular",
+      "color": [0.68, 0.25, 0.28],
+      "roughness": 0.58,
+      "compositeFma": "FMA37688",
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "rectus-abdominis",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.73, 0.29, 0.31],
+      "roughness": 0.55,
+      "fmaIds": ["FMA13377", "FMA13378"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "external-oblique",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.70, 0.27, 0.30],
+      "roughness": 0.56,
+      "fmaIds": ["FMA13336", "FMA13337"],
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "trapezius",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.71, 0.28, 0.30],
+      "roughness": 0.56,
+      "compositeFma": "FMA9626",
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "latissimus-dorsi",
+      "system": "muscular",
+      "layer": "deep-muscular",
+      "color": [0.67, 0.25, 0.28],
+      "roughness": 0.58,
+      "fmaIds": ["FMA13358", "FMA13359"],
+      "targetTriangles": 4500
+    },
+    {
+      "slug": "gluteus-maximus",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.72, 0.28, 0.30],
+      "roughness": 0.56,
+      "fmaIds": ["FMA22328", "FMA22329"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "quadriceps-femoris",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.73, 0.29, 0.31],
+      "roughness": 0.55,
+      "compositeFma": "FMA22428",
+      "targetTriangles": 5000
+    },
+    {
+      "slug": "gastrocnemius",
+      "system": "muscular",
+      "layer": "superficial-muscular",
+      "color": [0.71, 0.27, 0.29],
+      "roughness": 0.56,
+      "compositeFma": "FMA22541",
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "heart",
+      "system": "cardiovascular",
+      "layer": "internal-organs",
+      "color": [0.76, 0.16, 0.19],
+      "roughness": 0.42,
+      "fmaIds": ["FMA7274"],
+      "targetTriangles": 5000
+    },
+    {
+      "slug": "trachea",
+      "system": "respiratory",
+      "layer": "internal-organs",
+      "color": [0.83, 0.67, 0.65],
+      "roughness": 0.55,
+      "fmaIds": ["FMA7394"],
+      "targetTriangles": 2500
+    },
+    {
+      "slug": "lungs",
+      "system": "respiratory",
+      "layer": "internal-organs",
+      "color": [0.85, 0.55, 0.58],
+      "roughness": 0.58,
+      "compositeFma": "FMA7195",
+      "targetTriangles": 5500
+    },
+    {
+      "slug": "liver",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "color": [0.55, 0.23, 0.19],
+      "roughness": 0.40,
+      "fmaIds": ["FMA7197"],
+      "targetTriangles": 4000
+    },
+    {
+      "slug": "stomach",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "color": [0.82, 0.56, 0.48],
+      "roughness": 0.50,
+      "fmaIds": ["FMA7148"],
+      "targetTriangles": 3000
+    },
+    {
+      "slug": "pancreas",
+      "system": "digestive",
+      "layer": "internal-organs",
+      "color": [0.86, 0.69, 0.42],
+      "roughness": 0.54,
+      "fmaIds": ["FMA7198nsn"],
+      "targetTriangles": 2500
+    },
+    {
+      "slug": "brain",
+      "system": "nervous",
+      "layer": "nervous",
+      "color": [0.86, 0.72, 0.68],
+      "roughness": 0.58,
+      "fmaIds": ["FMA62004", "FMA67944", "FMA67943", "FMA72669", "FMA72668", "FMA72667", "FMA72666", "FMA72665", "FMA73310"],
+      "targetTriangles": 5500
+    },
+    {
+      "slug": "kidneys",
+      "system": "urinary",
+      "layer": "internal-organs",
+      "color": [0.58, 0.21, 0.22],
+      "roughness": 0.42,
+      "fmaIds": ["FMA7204", "FMA7205"],
+      "targetTriangles": 3500
+    },
+    {
+      "slug": "urinary-bladder",
+      "system": "urinary",
+      "layer": "internal-organs",
+      "color": [0.82, 0.54, 0.46],
+      "roughness": 0.52,
+      "fmaIds": ["FMA15900"],
+      "targetTriangles": 2500
+    },
+    {
+      "slug": "spleen",
+      "system": "lymphatic",
+      "layer": "internal-organs",
+      "color": [0.49, 0.19, 0.26],
+      "roughness": 0.45,
+      "fmaIds": ["FMA7196"],
+      "targetTriangles": 2500
+    }
+  ]
+}

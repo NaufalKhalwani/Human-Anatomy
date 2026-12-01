@@ -1,0 +1,595 @@
+{
+  "model_name": "human-anatomy-mvp",
+  "format": "GLB",
+  "gltf_version": "2.0",
+  "status": "validated",
+  "file_size_bytes": 1197816,
+  "binary_chunk_bytes": 1176048,
+  "mesh_count": 29,
+  "material_count": 8,
+  "total_vertices": 28306,
+  "total_triangles": 41392,
+  "validated_at": "2026-11-24T16:29:03.454Z",
+  "meshes": [
+    {
+      "mesh_identifier": "brain",
+      "mesh_name": "brain",
+      "system_slug": "nervous",
+      "layer": "nervous",
+      "vertices": 1084,
+      "triangles": 1656,
+      "bounds": {
+        "min": [
+          -0.055964,
+          1.549,
+          -0.055398
+        ],
+        "max": [
+          0.055964,
+          1.703895,
+          0.06308
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "skull",
+      "mesh_name": "skull",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 1445,
+      "triangles": 2196,
+      "bounds": {
+        "min": [
+          -0.072,
+          1.51,
+          -0.087064
+        ],
+        "max": [
+          0.072,
+          1.743,
+          0.097
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "cervical-spine",
+      "mesh_name": "cervical-spine",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 987,
+      "triangles": 1260,
+      "bounds": {
+        "min": [
+          -0.02,
+          1.399403,
+          -0.056648
+        ],
+        "max": [
+          0.02,
+          1.527,
+          0.001
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "thoracic-spine",
+      "mesh_name": "thoracic-spine",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 1908,
+      "triangles": 2496,
+      "bounds": {
+        "min": [
+          -0.023,
+          1.109859,
+          -0.10838
+        ],
+        "max": [
+          0.023,
+          1.3945,
+          -0.032501
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "lumbar-spine",
+      "mesh_name": "lumbar-spine",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 960,
+      "triangles": 1292,
+      "bounds": {
+        "min": [
+          -0.042,
+          0.84171,
+          -0.079632
+        ],
+        "max": [
+          0.042,
+          1.102,
+          -0.005577
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "sternum",
+      "mesh_name": "sternum",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 288,
+      "triangles": 404,
+      "bounds": {
+        "min": [
+          -0.03,
+          1.192,
+          0.077276
+        ],
+        "max": [
+          0.03,
+          1.389,
+          0.103573
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "rib-cage",
+      "mesh_name": "rib-cage",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 6300,
+      "triangles": 9280,
+      "bounds": {
+        "min": [
+          -0.159057,
+          1.1185,
+          -0.077318
+        ],
+        "max": [
+          0.159057,
+          1.3855,
+          0.105889
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "clavicle",
+      "mesh_name": "clavicle",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 556,
+      "triangles": 792,
+      "bounds": {
+        "min": [
+          -0.196,
+          1.375,
+          0.004
+        ],
+        "max": [
+          0.196,
+          1.404499,
+          0.095
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "pelvis",
+      "mesh_name": "pelvis",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 1093,
+      "triangles": 1624,
+      "bounds": {
+        "min": [
+          -0.141799,
+          0.800051,
+          -0.06851
+        ],
+        "max": [
+          0.141799,
+          0.97888,
+          0.078
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "humerus",
+      "mesh_name": "humerus",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 572,
+      "triangles": 816,
+      "bounds": {
+        "min": [
+          -0.262,
+          1.021,
+          -0.029
+        ],
+        "max": [
+          0.262,
+          1.379,
+          0.02
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "radius-ulna",
+      "mesh_name": "radius-ulna",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 1068,
+      "triangles": 1504,
+      "bounds": {
+        "min": [
+          -0.289,
+          0.762,
+          -0.016
+        ],
+        "max": [
+          0.289,
+          1.052,
+          0.031
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "femur",
+      "mesh_name": "femur",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 598,
+      "triangles": 864,
+      "bounds": {
+        "min": [
+          -0.142806,
+          0.423,
+          -0.023
+        ],
+        "max": [
+          0.142806,
+          0.865,
+          0.034
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "tibia-fibula",
+      "mesh_name": "tibia-fibula",
+      "system_slug": "skeletal",
+      "layer": "skeletal",
+      "vertices": 1080,
+      "triangles": 1520,
+      "bounds": {
+        "min": [
+          -0.125,
+          0.049,
+          -0.017
+        ],
+        "max": [
+          0.125,
+          0.463,
+          0.032
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "heart",
+      "mesh_name": "heart",
+      "system_slug": "cardiovascular",
+      "layer": "vascular",
+      "vertices": 838,
+      "triangles": 1252,
+      "bounds": {
+        "min": [
+          -0.033,
+          1.198429,
+          -0.025
+        ],
+        "max": [
+          0.061222,
+          1.344,
+          0.070299
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "trachea",
+      "mesh_name": "trachea",
+      "system_slug": "respiratory",
+      "layer": "internal-organs",
+      "vertices": 791,
+      "triangles": 1104,
+      "bounds": {
+        "min": [
+          -0.057,
+          1.276,
+          -0.005
+        ],
+        "max": [
+          0.057,
+          1.478,
+          0.037
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "lungs",
+      "mesh_name": "lungs",
+      "system_slug": "respiratory",
+      "layer": "internal-organs",
+      "vertices": 630,
+      "triangles": 1040,
+      "bounds": {
+        "min": [
+          -0.124401,
+          1.153336,
+          -0.056
+        ],
+        "max": [
+          0.124705,
+          1.363587,
+          0.068
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "liver",
+      "mesh_name": "liver",
+      "system_slug": "digestive",
+      "layer": "internal-organs",
+      "vertices": 536,
+      "triangles": 872,
+      "bounds": {
+        "min": [
+          -0.114974,
+          1.073093,
+          -0.02191
+        ],
+        "max": [
+          0.050253,
+          1.162907,
+          0.07791
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "stomach",
+      "mesh_name": "stomach",
+      "system_slug": "digestive",
+      "layer": "internal-organs",
+      "vertices": 294,
+      "triangles": 420,
+      "bounds": {
+        "min": [
+          -0.002,
+          1.044,
+          -0.009027
+        ],
+        "max": [
+          0.089251,
+          1.17,
+          0.053213
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "pectoralis-major",
+      "mesh_name": "pectoralis-major",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 1006,
+      "triangles": 1504,
+      "bounds": {
+        "min": [
+          -0.209,
+          1.243426,
+          0.012
+        ],
+        "max": [
+          0.209,
+          1.366574,
+          0.128143
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "deltoid",
+      "mesh_name": "deltoid",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 494,
+      "triangles": 792,
+      "bounds": {
+        "min": [
+          -0.25127,
+          1.280066,
+          -0.043332
+        ],
+        "max": [
+          0.25127,
+          1.409934,
+          0.043332
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "biceps-brachii",
+      "mesh_name": "biceps-brachii",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 558,
+      "triangles": 784,
+      "bounds": {
+        "min": [
+          -0.246,
+          1.061,
+          0.004
+        ],
+        "max": [
+          0.246,
+          1.323,
+          0.057398
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "triceps-brachii",
+      "mesh_name": "triceps-brachii",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 558,
+      "triangles": 784,
+      "bounds": {
+        "min": [
+          -0.251,
+          1.057,
+          -0.057397
+        ],
+        "max": [
+          0.251,
+          1.328,
+          -0.004
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "rectus-abdominis",
+      "mesh_name": "rectus-abdominis",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 1320,
+      "triangles": 2016,
+      "bounds": {
+        "min": [
+          -0.058,
+          0.903,
+          0.068351
+        ],
+        "max": [
+          0.058,
+          1.188,
+          0.107649
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "external-oblique",
+      "mesh_name": "external-oblique",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 442,
+      "triangles": 704,
+      "bounds": {
+        "min": [
+          -0.145248,
+          0.927524,
+          -0.02193
+        ],
+        "max": [
+          0.145248,
+          1.162476,
+          0.08993
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "trapezius",
+      "mesh_name": "trapezius",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 772,
+      "triangles": 1208,
+      "bounds": {
+        "min": [
+          -0.137339,
+          1.188808,
+          -0.103549
+        ],
+        "max": [
+          0.137339,
+          1.475511,
+          -0.038181
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "latissimus-dorsi",
+      "mesh_name": "latissimus-dorsi",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 442,
+      "triangles": 704,
+      "bounds": {
+        "min": [
+          -0.160918,
+          1.013232,
+          -0.10308
+        ],
+        "max": [
+          0.160918,
+          1.256768,
+          -0.05292
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "gluteus-maximus",
+      "mesh_name": "gluteus-maximus",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 570,
+      "triangles": 936,
+      "bounds": {
+        "min": [
+          -0.149772,
+          0.763996,
+          -0.113939
+        ],
+        "max": [
+          0.149772,
+          0.926004,
+          -0.018061
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "quadriceps-femoris",
+      "mesh_name": "quadriceps-femoris",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 558,
+      "triangles": 784,
+      "bounds": {
+        "min": [
+          -0.149978,
+          0.473,
+          -0.004
+        ],
+        "max": [
+          0.149978,
+          0.847,
+          0.07904
+        ]
+      }
+    },
+    {
+      "mesh_identifier": "gastrocnemius",
+      "mesh_name": "gastrocnemius",
+      "system_slug": "muscular",
+      "layer": "superficial-muscular",
+      "vertices": 558,
+      "triangles": 784,
+      "bounds": {
+        "min": [
+          -0.133993,
+          0.197,
+          -0.075196
+        ],
+        "max": [
+          0.133993,
+          0.457,
+          -0.002
+        ]
+      }
+    }
+  ]
+}
